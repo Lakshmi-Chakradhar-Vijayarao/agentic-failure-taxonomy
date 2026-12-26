@@ -1,4 +1,4 @@
-> **Note (updated November 2026).** This is an earlier version of the work ("Cascade Is Real But Overstated"). The current version, *Measured Difficulty, Not Early Warning: A Pre-registered Re-audit of Failure Prediction in LLM Self-Refinement*, is under review (extended version). It adds a pre-registered test showing that measured question difficulty alone predicts failure (AUROC 0.96–0.97 on NQ-open), with no detectable added information from the hidden-state probe.
+> **Earlier version. The current code is in [p3-self-refinement-reaudit](https://github.com/Lakshmi-Chakradhar-Vijayarao/p3-self-refinement-reaudit).** This repository holds the first version of the work ("Cascade Is Real But Overstated"). The current paper is *Measured Difficulty, Not Early Warning: A Validity Check on Difficulty Baselines for LLM Failure Probes* (preprint, December 2026, [doi:10.5281/zenodo.25217086](https://doi.org/10.5281/zenodo.25217086)). It adds a pre-registered test showing that measured question difficulty alone predicts failure (AUROC 0.96–0.97 on NQ-open), with no detectable added information from the hidden-state probe.
 
 ---
 
